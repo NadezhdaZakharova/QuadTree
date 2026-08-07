@@ -1,0 +1,61 @@
+{
+	"configurations" : 
+	[
+		{
+			"abstractTargets" : [],
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Debug-f040eec181a89de70dbe.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.14"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "quadtree_compress",
+					"targetIndexes" : 
+					[
+						0
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "quadtree_compress::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-quadtree_compress-Debug-c54441a7ab95a7981bdc.json",
+					"name" : "quadtree_compress",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Users/User/Desktop/\u0420\u0435\u043f\u043e\u0437\u0438\u0442\u043e\u0440\u0438\u0438/QuadTree/out/build/x64-Debug",
+		"source" : "C:/Users/User/Desktop/\u0420\u0435\u043f\u043e\u0437\u0438\u0442\u043e\u0440\u0438\u0438/QuadTree"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 10
+	}
+}

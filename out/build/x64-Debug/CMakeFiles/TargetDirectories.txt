@@ -1,0 +1,3 @@
+C:/Users/User/Desktop/Репозитории/QuadTree/out/build/x64-Debug/CMakeFiles/quadtree_compress.dir
+C:/Users/User/Desktop/Репозитории/QuadTree/out/build/x64-Debug/CMakeFiles/edit_cache.dir
+C:/Users/User/Desktop/Репозитории/QuadTree/out/build/x64-Debug/CMakeFiles/rebuild_cache.dir
